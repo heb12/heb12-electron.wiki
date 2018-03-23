@@ -3,6 +3,8 @@ These instructions are for installing the latest version from the master branch 
 [Node.js](https://nodejs.org/en/) is the main requirement, all other dependencies required for installing are installed via Node. 
 
 If you are running Windows, install [Git for Windows](https://gitforwindows.org/) if you haven't already.
+
+If you are running OS X, install Git from [here](https://sourceforge.net/projects/git-osx-installer/).
 # Installation
 Run these commands to install the newest version for testing and building.
 <pre>
