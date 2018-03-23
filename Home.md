@@ -1,0 +1,1 @@
+Welcome to the bible-electron wiki! This will go through how to install, how to build, and more. 
