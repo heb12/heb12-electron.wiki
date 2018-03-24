@@ -1,4 +1,4 @@
-These instructions are for installing the latest version from the master branch for development purposes. The code may be unstable and
+These instructions are for installing the latest version from the master branch for development purposes. The code may be unstable and otherwise unsuitable for normal use.
 # Requirements
 [Node.js](https://nodejs.org/en/) is the main requirement, all other dependencies required for installing are installed via Node. 
 
