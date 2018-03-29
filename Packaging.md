@@ -1,4 +1,11 @@
 Have you made your edits and want to make an installer file? Here is the guide for that.
+## Beforehand
+You need to run the reset() function before packaging to reset localStorage changes that you would have made simply by running `yarn start`. 
+1. Run `yarn start`
+1. Press Ctrl+SHIFT+I
+1. Type `reset()` and press enter
+
+You should then see the message `Sucessfully reset localStorage`. You may now proceed.
 # Requirements
 You must have these installed for the packaging to work.
 ## Node.js
