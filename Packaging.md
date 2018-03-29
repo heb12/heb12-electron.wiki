@@ -17,4 +17,4 @@ Everything else you need is already listed in the package dependencies, so just 
 * Electron
 * Electron builder 
 # Packaging
-Make sure you are in the `bible-electron` directory, then run `yarn dist`. The command will take little bit, but when it is done, there will be the installer files for you operating system in the `dist` directory.
+Make sure you are in the `heb12` directory, then run `yarn dist`. The command will take little bit, but when it is done, there will be the installer files for you operating system in the `dist` directory.
