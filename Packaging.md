@@ -1,19 +1,19 @@
 Have you made your edits and want to make an installer file? Here is the guide for that.
-## Beforehand
+# Beforehand
 You need to run the reset() function before packaging to reset localStorage changes that you would have made simply by running `yarn start`. 
 1. Run `yarn start`
 1. Press `Ctrl`+`SHIFT`+`I` at the same time
 1. Type `reset()` and press enter
 
 You should then see the message `Sucessfully reset localStorage`. You may now proceed.
-# Requirements
+## Required Packages
 You must have these installed for the packaging to work.
-## Node.js
+### Node.js
 You have to have Node installed even to run the program, so you probably already have it installed. If not, refer [here](https://nodejs.org/en/).
-## Yarn
+### Yarn
 Yarn is used for running the `dist` script. Get it [here](https://yarnpkg.com/en/docs/install).
-## Others
-Everything else you need is already listed in the package dependencies, so just run `npm install` and you will have them. Here is a list for reference.
+### Others
+Everything else you need is already listed in the package dependencies, so just run `yarn install` and you will have them. Here is a list for reference.
 * Electron
 * Electron builder 
 # Packaging
