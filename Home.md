@@ -1,1 +1,1 @@
-Welcome to the bible-electron wiki! This will go through how to install, how to build, and more. 
+Welcome to the Heb12 wiki! This will go through how to install, how to build, and more. 
