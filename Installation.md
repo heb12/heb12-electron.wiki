@@ -10,7 +10,7 @@ If you are running OS X, install Git from [here](https://sourceforge.net/project
 # Installation
 Run these commands to install the newest version for testing and building.
 <pre>
-$ git clone https://github.com/masterofthetiger/heb12.git
+$ git clone https://github.com/heb12/heb12.git
 $ cd heb12
 $ yarn install
 </pre>
