@@ -1,4 +1,3 @@
-# Packages
 These are pre-packaged files that allow you to easily install the program, rather than getting it directly from the GitHub Repository.
 
 Note: these downloads may be outdated. They do not provide automatic updates either.
