@@ -1,5 +1,7 @@
 Have you made your edits and want to make an installer file? Here is the guide for that.
-# Reset Data
+# Preparation
+Do these before packaging.
+## Reset Data
 You need to run the reset() function before packaging to reset localStorage changes that you would have made simply by running `yarn start`. 
 1. Run `yarn start`
 1. Press `Ctrl`+`SHIFT`+`I` at the same time
