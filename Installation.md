@@ -1,12 +1,8 @@
 These instructions are for installing the latest version from the master branch for development purposes. The code may be unstable and otherwise unsuitable for normal use.
 # Requirements
-[Node.js](https://nodejs.org/en/) is the main requirement, all other dependencies required for installing are installed via Node. 
+[Node.js](https://nodejs.org/en/) >= 5.1.1 is the main requirement, all other dependencies required for installing are installed via Node. 
 
-Yarn is what is used now instead of Node (Yarn still requires Node.js, so don't forget to install Node!). Get it [here](https://yarnpkg.com/en/docs/install).
-
-If you are running Windows, install [Git for Windows](https://gitforwindows.org/) if you haven't already.
-
-If you are running OS X, install Git from [here](https://sourceforge.net/projects/git-osx-installer/).
+[Yarn](https://yarnpkg.com/en/docs/install) is one of the most important programs for this.
 # Installation
 Run these commands to install the newest version for testing and building.
 <pre>
