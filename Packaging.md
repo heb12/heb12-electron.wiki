@@ -1,5 +1,5 @@
 Have you made your edits and want to make an installer file? Here is the guide for that.
-# Beforehand
+# Reset Data
 You need to run the reset() function before packaging to reset localStorage changes that you would have made simply by running `yarn start`. 
 1. Run `yarn start`
 1. Press `Ctrl`+`SHIFT`+`I` at the same time
@@ -24,5 +24,6 @@ If you are running a Debian based distribution, run `sudo apt install rpm`.
 Everything else you need is already listed in the package dependencies, so just run `yarn install` and you will have them. Here is a list for reference.
 * Electron
 * Electron builder 
+
 # Packaging
 Make sure you are in the `heb12` directory, then run `yarn dist`. The command will take little bit, but when it is done, there will be the installer files for your operating system in the `dist` directory.
