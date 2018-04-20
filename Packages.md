@@ -15,7 +15,7 @@ There are three different files we have for Linux.
 - [.rpm](https://drive.google.com/open?id=1CS6kvadIae9LyaJHs7yxKCA6b3AFzHZ5)
 - [.AppImage](https://drive.google.com/open?id=1SMvdlKn13VCyMsCbfIxVQ6H32IB26bmm)
 
-*These packages are from 2018-03-29*
+*These packages are from 2018-04-20 the latest commit was [556f3eb](https://github.com/heb12/heb12/commit/556f3ebaba75f8b182997133c6ace5f4e29782ca)*
 
 The .deb file can be installed on any Debian based distribution (e.g. Debian, Ubuntu, Linux Mint, Pure OS). The .rpm file can be installed on any Red Hat based distribution (e.g. RHEL, Fedora, Cent OS). The .AppImage file is not actually installed, it is simply clicked to run. It works on any distribution.
 
