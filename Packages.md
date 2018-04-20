@@ -5,7 +5,9 @@ Note: these downloads may be outdated. They do not provide automatic updates eit
 ## Windows
 Get the Windows .exe file from [Google drive](https://drive.google.com/open?id=1DVAs3tqKXHSrvxKar7DlOyPex3PCiVDb)
 
-This version was uploaded on 2018-04-16, and the latest commit it includes is [59cb24f](https://github.com/heb12/heb12/commit/59cb24f2407c4fae8903493429d4757f1a3dc125) by @MasterOfTheTiger.
+**Note**: If you use McAfee the program might not install. This is a known error and we are working on it
+
+*This version was uploaded on 2018-04-16, and the latest commit it includes is [59cb24f](https://github.com/heb12/heb12/commit/59cb24f2407c4fae8903493429d4757f1a3dc125) by @MasterOfTheTiger.*
 
 ## Linux
 There are three different files we have for Linux. 
