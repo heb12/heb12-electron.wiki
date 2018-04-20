@@ -10,8 +10,16 @@ You should then see the message `Sucessfully reset localStorage`. You may now pr
 You must have these installed for the packaging to work.
 ### Node.js
 You have to have Node installed even to run the program, so you probably already have it installed. If not, refer [here](https://nodejs.org/en/).
+
+The version of NPM must be greater or equal than 5.1.1.
 ### Yarn
 Yarn is used for running the `dist` script. Get it [here](https://yarnpkg.com/en/docs/install).
+### Notes for Linux
+If you are packaging on Linux, make sure you have the following installed:
+#### rpmbuild
+RPM is short for "Red Hat Package Manager", and is used as the package manager for Red Hat based distributions such Fedora, RHEL, and CentOS. Since you are packaging for those distributions, the package `rpmbuild` must be installed on your system. 
+
+If you are running a Debian based distribution, run `sudo apt install rpm`.
 ### Others
 Everything else you need is already listed in the package dependencies, so just run `yarn install` and you will have them. Here is a list for reference.
 * Electron
