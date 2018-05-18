@@ -1,6 +1,9 @@
+**Note:** We are now using GitHub releases to keep track of binaries. Go [there](https://github.com/heb12/heb12/releases) to get the latest downloads.
+---
+
 These are pre-packaged files that allow you to easily install the program, rather than getting it directly from the GitHub Repository.
 
-Note: these downloads may be outdated. They do not provide automatic updates either.
+Note: these downloads may be outdated. They do not provide automatic updates either. 
 
 ## Windows
 Get the Windows .exe file from [Google drive](https://drive.google.com/open?id=1DVAs3tqKXHSrvxKar7DlOyPex3PCiVDb)
