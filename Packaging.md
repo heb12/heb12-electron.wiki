@@ -23,6 +23,9 @@ If you are packaging on Linux, make sure you have the following installed:
 #### rpmbuild
 RPM is short for "Red Hat Package Manager", and is used as the package manager for Red Hat based distributions such Fedora, RHEL, and CentOS. Since you are packaging for those distributions, the package `rpmbuild` must be installed on your system. 
 
+#### Snapcraft
+To be able to make the snap package you must install snapcraft. To install snapcraft you must have the snapd package installed on your system. Then install snapcraft by running: `sudo snap install snapcraft --classic`. Note: only Ubuntu supports classic confinement for snap packages.
+
 If you are running a Debian based distribution, run `sudo apt install rpm`.
 ### Others
 Everything else you need is already listed in the package dependencies, so just run `yarn install` and you will have them. Here is a list for reference.
