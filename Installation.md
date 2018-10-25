@@ -1,13 +1,15 @@
-These instructions are for installing the latest version from the master branch for development purposes. The code may be unstable and otherwise unsuitable for normal use.
-# Requirements
-[Node.js](https://nodejs.org/en/) >= 5.1.1 is the main requirement, all other dependencies required for installing are installed via Node. 
+This is a guide to installing the program. 
 
-[Yarn](https://yarnpkg.com/en/docs/install) is one of the most important programs for this.
-# Installation
-Run these commands to install the newest version for testing and building.
-<pre>
-$ git clone https://github.com/heb12/heb12.git
-$ cd heb12
-$ yarn install
-</pre>
-Then you can run the program with `yarn run`.
+## Download Package
+Download the latest version of Heb12 from [GitHub releases](https://github.com/heb12/heb12-desktop/releases) for your operating system. Here is a quick guide:
+
+### Windows
+- .exe file
+
+### MacOS
+No installer file yet. Build one [with these instructions](https://github.com/heb12/heb12-desktop/wiki/Packaging).
+
+### GNU/Linux
+There are many different installer files for GNU/Linux systems. The `.AppImage` will run on any GNU/Linux distribution; the `.deb` will run on any Debian based distribution (Ubuntu, Linux Mint, Devuan etc.); and the `.rpm` will run on any RedHat based distribution (Fedora, CentOS, RHEL, etc.). 
+
+## Installing
