@@ -1,15 +1,14 @@
 Have you made your edits and want to make an installer file? Here is the guide for that.
 # Preparation
 Do these steps before packaging.
-## Install
-You must [install](https://github.com/heb12/heb12/wiki/Installation) the program before packaging it.
-## Reset Data
-You need to run the reset() function before packaging to reset localStorage changes that you would have made simply by running `yarn start`. 
-1. Run `yarn start`
-1. Press `Ctrl`+`SHIFT`+`I` at the same time
-1. Type `reset()` and press enter
+## Download
+<pre>
+$ git clone https://github.com/heb12/heb12.git
+$ cd heb12
+$ npm install # or yarn install
+</pre>
+Then you can run the program with `npm run start` or `yarn start`.
 
-You should then see the message `Sucessfully reset localStorage`. You may now proceed.
 ## Required Packages
 You must have these installed for the packaging to work.
 ### Node.js
